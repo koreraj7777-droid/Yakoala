@@ -1,0 +1,30 @@
+{
+  "app": {
+    "name": "Yakoala",
+    "tagline": "Habla. Aprende. Brilla."
+  },
+  "auth": {
+    "signIn": "Iniciar sesión",
+    "signOut": "Cerrar sesión",
+    "email": "Correo",
+    "password": "Contraseña",
+    "continueWithApple": "Continuar con Apple",
+    "continueWithGoogle": "Continuar con Google",
+    "magicLinkSent": "Revisa tu correo para el enlace."
+  },
+  "home": {
+    "greeting": "Hola, ¿listo para practicar?",
+    "startVoice": "Iniciar chat de voz",
+    "checkGrammar": "Revisar gramática"
+  },
+  "grammar": {
+    "placeholder": "Escribe una frase para revisar…",
+    "submit": "Revisar",
+    "correctedLabel": "Corregido",
+    "errorsLabel": "Errores"
+  },
+  "errors": {
+    "generic": "Algo salió mal. Inténtalo de nuevo.",
+    "network": "Error de red. Verifica tu conexión."
+  }
+}
